@@ -1,0 +1,151 @@
+WEBVTT
+
+00:00:00.310 --> 00:00:03.840 line:76% size:90%
+I picked the bookshop. Why am I seeing flowers again?
+
+00:00:04.380 --> 00:00:07.400 line:76% size:90%
+Would you dare hit Publish now?
+
+00:00:08.150 --> 00:00:12.310 line:76% size:90%
+We need to rebuild all three apps.
+
+00:00:12.540 --> 00:00:14.690 line:76% size:90%
+But the stores must stay open.
+
+00:00:14.880 --> 00:00:17.460 line:76% size:90%
+First, walk the agent through the old system.
+
+00:00:17.640 --> 00:00:20.970 line:76% size:90%
+Agree on what stays and what changes.
+
+00:00:21.220 --> 00:00:25.100 line:76% size:90%
+Should we move the whole merchant dashboard first?
+
+00:00:25.210 --> 00:00:27.350 line:76% size:90%
+What if we finish the dashboard
+
+00:00:27.380 --> 00:00:30.580 line:76% size:90%
+before we notice visitors see the wrong version?
+
+00:00:30.750 --> 00:00:32.270 line:76% size:90%
+That’s a lot of rework.
+
+00:00:32.620 --> 00:00:34.600 line:76% size:90%
+Publish one homepage first.
+
+00:00:34.720 --> 00:00:37.180 line:76% size:90%
+Keep going once all three apps agree.
+
+00:00:37.600 --> 00:00:39.740 line:76% size:90%
+Fix the store mix-up.
+
+00:00:40.070 --> 00:00:43.220 line:76% size:90%
+I’d rather retry than edit the wrong store.
+
+00:00:44.030 --> 00:00:47.610 line:76% size:90%
+Make this intermittent bug repeatable in development.
+
+00:00:48.260 --> 00:00:51.660 line:76% size:90%
+Would a name check catch the wrong poster?
+
+00:00:52.490 --> 00:00:54.050 line:76% size:90%
+Keep the backend as it is.
+
+00:00:54.140 --> 00:00:58.600 line:76% size:90%
+Can we verify each batch as we go?
+
+00:00:58.980 --> 00:01:01.060 line:76% size:90%
+Twelve modules, four batches.
+
+00:01:01.260 --> 00:01:04.810 line:76% size:90%
+Check old behavior, build the shell, then add editing.
+
+00:01:04.860 --> 00:01:06.870 line:76% size:90%
+Finally, verify publishing and rollback.
+
+00:01:08.140 --> 00:01:10.220 line:76% size:90%
+Why does a shared button depend on the dashboard?
+
+00:01:10.540 --> 00:01:13.840 line:76% size:90%
+Let the tools catch this early.
+
+00:01:14.050 --> 00:01:16.320 line:76% size:90%
+When we run a test,
+
+00:01:16.440 --> 00:01:18.550 line:76% size:90%
+we can control which response arrives first.
+
+00:01:18.720 --> 00:01:20.990 line:76% size:90%
+No more relying on luck.
+
+00:01:21.390 --> 00:01:23.230 line:76% size:90%
+Let’s stop here for today.
+
+00:01:23.450 --> 00:01:25.640 line:76% size:90%
+Two of five tasks done.
+
+00:01:25.730 --> 00:01:27.270 line:76% size:90%
+The tests haven’t run yet.
+
+00:01:28.100 --> 00:01:30.090 line:76% size:90%
+Next day, new session.
+
+00:01:30.190 --> 00:01:32.550 line:76% size:90%
+Continue working on store switching.
+
+00:01:32.650 --> 00:01:35.730 line:76% size:90%
+Batch three. Three tasks left.
+
+00:01:35.820 --> 00:01:39.330 line:76% size:90%
+Keep the API. Reproduce the issue first.
+
+00:01:39.470 --> 00:01:42.320 line:76% size:90%
+With approval, the agent writes the test.
+
+00:01:42.430 --> 00:01:44.530 line:76% size:90%
+Fix the bug and retest.
+
+00:01:44.590 --> 00:01:46.970 line:76% size:90%
+API changes need your approval.
+
+00:01:47.080 --> 00:01:50.120 line:76% size:90%
+Both requests say Spring Flowers.
+
+00:01:50.200 --> 00:01:53.050 line:76% size:90%
+Would you notice an old poster replacing the new one?
+
+00:01:53.230 --> 00:01:56.680 line:76% size:90%
+Compare the posters side by side.
+
+00:01:56.940 --> 00:02:00.080 line:76% size:90%
+It should say “In stock today.”
+
+00:02:00.230 --> 00:02:03.600 line:76% size:90%
+Now the old poster fails the check.
+
+00:02:03.710 --> 00:02:06.000 line:76% size:90%
+Untested cases stay marked as pending.
+
+00:02:06.120 --> 00:02:08.280 line:76% size:90%
+Bring back the original checklist.
+
+00:02:08.400 --> 00:02:11.740 line:76% size:90%
+Do bookmarks work? Can we trace each release?
+
+00:02:12.060 --> 00:02:14.850 line:76% size:90%
+Once checks and approvals are in place,
+
+00:02:14.940 --> 00:02:17.810 line:76% size:90%
+low-risk changes can merge automatically.
+
+00:02:18.050 --> 00:02:19.950 line:76% size:90%
+Try one store first.
+
+00:02:20.120 --> 00:02:22.780 line:76% size:90%
+Rehearse the rollback beforehand.
+
+00:02:23.020 --> 00:02:26.930 line:76% size:90%
+Build in batches. Verify every step.
+
+00:02:27.040 --> 00:02:29.910 line:76% size:90%
+Pick your coding tool to get started.
